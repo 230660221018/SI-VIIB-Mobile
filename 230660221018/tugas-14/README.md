@@ -34,14 +34,18 @@ Aplikasi menyediakan halaman Beranda, Pengajuan, dan Akun serta fitur pengelolaa
 
 **1. Halaman Beranda**
 
-<img src="bukti-build/screenshot/01-beranda-mobile.jpeg" alt="Halaman Beranda SIPORA" width="250">
+<img src="bukti-build/screenshot/01-beranda-mobile.jpeg" alt="Halaman Beranda SIPORA" width="250">  
+  
+
 **2. Halaman Pengajuan**
 
 <img src="bukti-build/screenshot/02-pengajuan-mobile.jpeg" alt="Halaman Pengajuan SIPORA" width="250">
+  
 
 **3. Formulir Pengajuan**
 
 <img src="bukti-build/screenshot/03-form-pengajuan.jpeg" alt="Formulir Pengajuan SIPORA" width="250">
+  
 
 **4. Detail Pengajuan**
 
@@ -54,15 +58,18 @@ Aplikasi menyediakan halaman Beranda, Pengajuan, dan Akun serta fitur pengelolaa
 <img src="bukti-build/screenshot/05-halaman-desktop.png" alt="Tampilan Desktop SIPORA" width="700">
 
 ### Hasil Pemeriksaan dan Pengujian
+  
 
 **6. Hasil Flutter Analyze**
 
 ![Hasil Flutter Analyze](bukti-build/screenshot/06-hasil-analyze.png)
+  
 
 **7. Hasil Flutter Test**
 
 ![Hasil Flutter Test](bukti-build/screenshot/07-hasil-test.png)
-
+  
+  
 **8. Hasil Build APK**
 
 ![Hasil Build APK](bukti-build/screenshot/08-hasil-build-apk.png)
