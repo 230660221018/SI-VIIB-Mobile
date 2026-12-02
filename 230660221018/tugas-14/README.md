@@ -34,25 +34,24 @@ Aplikasi menyediakan halaman Beranda, Pengajuan, dan Akun serta fitur pengelolaa
 
 **1. Halaman Beranda**
 
-![Halaman Beranda SIPORA](bukti-build/screenshot/01-beranda-mobile.jpeg)
-
+<img src="bukti-build/screenshot/01-beranda-mobile.jpeg" alt="Halaman Beranda SIPORA" width="250">
 **2. Halaman Pengajuan**
 
-![Halaman Pengajuan SIPORA](bukti-build/screenshot/02-pengajuan-mobile.jpeg)
+<img src="bukti-build/screenshot/02-pengajuan-mobile.jpeg" alt="Halaman Pengajuan SIPORA" width="250">
 
 **3. Formulir Pengajuan**
 
-![Formulir Pengajuan SIPORA](bukti-build/screenshot/03-form-pengajuan.jpeg)
+<img src="bukti-build/screenshot/03-form-pengajuan.jpeg" alt="Formulir Pengajuan SIPORA" width="250">
 
 **4. Detail Pengajuan**
 
-![Detail Pengajuan SIPORA](bukti-build/screenshot/04-detail-pengajuan.jpeg)
+<img src="bukti-build/screenshot/04-detail-pengajuan.jpeg" alt="Detail Pengajuan SIPORA" width="250">
 
 ### Tampilan Desktop
 
 **5. Halaman Desktop**
 
-![Tampilan Desktop SIPORA](bukti-build/screenshot/05-halaman-desktop.png)
+<img src="bukti-build/screenshot/05-halaman-desktop.png" alt="Tampilan Desktop SIPORA" width="700">
 
 ### Hasil Pemeriksaan dan Pengujian
 
